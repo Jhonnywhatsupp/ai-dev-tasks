@@ -1,0 +1,14 @@
+{
+  "name": "ai-dev-tasks",
+  "version": "1.0.0",
+  "description": "A collection of markdown files to supercharge feature development with AI-powered IDEs and CLIs.",
+  "private": true,
+  "license": "Apache-2.0",
+  "scripts": {
+    "lint": "markdownlint \"**/*.md\" --config .markdownlint.jsonc --ignore node_modules",
+    "lint:fix": "markdownlint \"**/*.md\" --config .markdownlint.jsonc --ignore node_modules --fix"
+  },
+  "devDependencies": {
+    "markdownlint-cli": "^0.45.0"
+  }
+}
